@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portfolio professionnel de Rino Randrianjanahary, étudiant ISGEI L3 spécialisé en informatique, télécommunications, réseaux, électronique, développement et data.">
+
+    <meta name="author" content="Rino Randrianjanahary">
+
+    <title>Rino Randrianjanahary | Portfolio</title>
+
+    <!-- POLICES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         PRELOADER
+    ========================== -->
+
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <span>RINO<span>.</span></span>
+            <small>INITIALISATION...</small>
+        </div>
+    </div>
+
+
+    <!-- =========================
+         BACKGROUND
+    ========================== -->
+
+    <div class="background">
+
+        <div class="grid-background"></div>
+
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+
+        <canvas id="particlesCanvas"></canvas>
+
+    </div>
+
+
+    <!-- =========================
+         PROGRESS BAR
+    ========================== -->
+
+    <div id="scrollProgress"></div>
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span>R</span>INO<span class="logo-dot">.</span>
+        </a>
+
+
+        <nav id="nav">
+
+            <a href="#home" class="active">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#skills">Compétences</a>
+            <a href="#experience">Expérience</a>
+            <a href="#projects">Projets</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+
+        <button id="menuButton" class="menu-button" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <main>
+
+        <section id="home" class="hero section">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="online-dot"></span>
+                    DISPONIBLE POUR DE NOUVEAUX PROJETS
+                </div>
+
+
+                <p class="hello">
+                    Bonjour, je suis
+                </p>
+
+
+                <h1>
+                    Rino
+                    <span class="gradient-name">
+                        Randrianjanahary
+                    </span>
+                </h1>
+
+
+                <div class="typing-box">
+
+                    <span class="typing-label">
+                        Je suis
+                    </span>
+
+                    <span id="typingText"></span>
+
+                    <span class="typing-cursor">|</span>
+
+                </div>
+
+
+                <p class="hero-description">
+
+                    Étudiant en <strong>3ème année à l'ISGEI</strong>,
+                    passionné par l'informatique, les télécommunications,
+                    les réseaux, l'électronique, le développement logiciel
+                    et l'analyse des données.
+
+                </p>
+
+
+                <p class="hero-description secondary-description">
+
+                    J'aime apprendre, expérimenter et transformer
+                    une idée en solution technologique concrète.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="button button-primary">
+                        <span>Explorer mes projets</span>
+                        <b>→</b>
+                    </a>
+
+                    <a href="#contact" class="button button-outline">
+                        Me contacter
+                    </a>
+
+                </div>
+
+
+                <div class="quick-tech">
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Python</span>
+                    <span>MATLAB</span>
+                    <span>Réseaux</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO -->
+
+            <div class="hero-visual reveal">
+
+                <div class="visual-orbit orbit-a"></div>
+                <div class="visual-orbit orbit-b"></div>
+                <div class="visual-orbit orbit-c"></div>
+
+
+                <div class="profile-glow"></div>
+
+
+                <div class="profile-wrapper">
+
+                    <div class="profile-border"></div>
+
+                    <img
+                        src="photo.jpg"
+                        alt="Photo de Rino Randrianjanahary"
+                        class="profile-image"
+                    >
+
+                    <div class="profile-online">
+                        <span></span>
+                        ONLINE
+                    </div>
+
+                </div>
+
+
+                <div class="floating-tech tech-one">
+                    <span>01</span>
+                    TELECOM
+                </div>
+
+
+                <div class="floating-tech tech-two">
+                    <span>02</span>
+                    NETWORK
+                </div>
+
+
+                <div class="floating-tech tech-three">
+                    <span>03</span>
+                    DATA
+                </div>
+
+
+                <div class="floating-tech tech-four">
+                    <span>04</span>
+                    CODE
+                </div>
+
+
+                <div class="scroll-indicator">
+
+                    <span></span>
+
+                    <small>
+                        SCROLL
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MARQUEE
+        ========================== -->
+
+        <div class="marquee">
+
+            <div class="marquee-track">
+
+                <span>INFORMATIQUE</span>
+                <i>✦</i>
+
+                <span>TÉLÉCOMMUNICATIONS</span>
+                <i>✦</i>
+
+                <span>RÉSEAUX</span>
+                <i>✦</i>
+
+                <span>ÉLECTRONIQUE</span>
+                <i>✦</i>
+
+                <span>BIG DATA</span>
+                <i>✦</i>
+
+                <span>DATA ANALYTICS</span>
+                <i>✦</i>
+
+                <span>PROGRAMMATION</span>
+                <i>✦</i>
+
+                <span>NAVIGATION AÉRIENNE</span>
+                <i>✦</i>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section id="about" class="section about-section">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">
+                    01 / PROFIL
+                </span>
+
+                <h2>
+                    Construire,
+                    <span>apprendre</span>,
+                    évoluer.
+                </h2>
+
+                <p>
+                    Un profil multidisciplinaire orienté technologie.
+                </p>
+
+            </div>
+
+
+            <div class="about-layout">
+
+                <div class="about-card glass reveal">
+
+                    <div class="card-icon">
+                        &lt;/&gt;
+                    </div>
+
+                    <h3>
+                        Qui suis-je ?
+                    </h3>
+
+                    <p>
+                        Je suis <strong>Rino Randrianjanahary</strong>,
+                        étudiant en troisième année à l'
+                        <strong>ISGEI</strong>.
+                    </p>
+
+                    <p>
+                        Mon parcours m'a permis de développer des
+                        connaissances dans plusieurs domaines
+                        technologiques : informatique,
+                        télécommunications, réseaux et électronique.
+                    </p>
+
+                    <p>
+                        Je m'intéresse également au développement
+                        logiciel, au Big Data, à la Data Analytics
+                        et aux nouvelles technologies.
+                    </p>
+
+                    <p>
+                        Mon objectif est de continuer à développer
+                        mes compétences à travers des projets
+                        pratiques et des expériences professionnelles.
+                    </p>
+
+                </div>
+
+
+                <div class="stats-grid reveal">
+
+                    <div class="stat-card glass">
+
+                        <span class="stat-number" data-target="3">
+                            0
+                        </span>
+
+                        <span>
+                            Années d'études
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat-card glass">
+
+                        <span class="stat-number" data-target="8">
+                            0
+                        </span>
+
+                        <span>
+                            Domaines techniques
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat-card glass">
+
+                        <span class="stat-number" data-target="20">
+                            0
+                        </span>
+
+                        <span>
+                            Projets & travaux
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat-card glass">
+
+                        <span class="stat-number" data-target="100">
+                            0
+                        </span>
+
+                        <span>
+                            Motivation %
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SKILLS
+        ========================== -->
+
+        <section id="skills" class="section skills-section">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">
+                    02 / EXPERTISE
+                </span>
+
+                <h2>
+                    Mes domaines
+                    <span>de compétence</span>
+                </h2>
+
+                <p>
+                    Un ensemble de compétences techniques
+                    développées pendant mes études et mes projets.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+
+                <!-- TELECOM -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>01</span>
+                        <span>TECH</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        📡
+                    </div>
+
+                    <h3>
+                        Télécommunications
+                    </h3>
+
+                    <p>
+                        Transmission des informations,
+                        signaux, communications et systèmes
+                        de télécommunication.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Signaux</span>
+                        <span>Transmission</span>
+                        <span>RF</span>
+                    </div>
+
+                </article>
+
+
+                <!-- RESEAUX -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>02</span>
+                        <span>NETWORK</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        🌐
+                    </div>
+
+                    <h3>
+                        Réseaux informatiques
+                    </h3>
+
+                    <p>
+                        Architecture réseau, communication
+                        entre équipements et compréhension
+                        des protocoles réseau.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>TCP/IP</span>
+                        <span>LAN</span>
+                        <span>WAN</span>
+                    </div>
+
+                </article>
+
+
+                <!-- DEVELOPPEMENT -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>03</span>
+                        <span>CODE</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        💻
+                    </div>
+
+                    <h3>
+                        Développement
+                    </h3>
+
+                    <p>
+                        Création d'interfaces web modernes,
+                        programmation et développement
+                        de solutions numériques.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </article>
+
+
+                <!-- ELECTRONIQUE -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>04</span>
+                        <span>HARDWARE</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        ⚡
+                    </div>
+
+                    <h3>
+                        Électronique
+                    </h3>
+
+                    <p>
+                        Circuits, systèmes électroniques,
+                        signaux et systèmes numériques.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Arduino</span>
+                        <span>Circuits</span>
+                        <span>Signaux</span>
+                    </div>
+
+                </article>
+
+
+                <!-- DATA -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>05</span>
+                        <span>DATA</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        📊
+                    </div>
+
+                    <h3>
+                        Data Analytics
+                    </h3>
+
+                    <p>
+                        Exploration, traitement, organisation
+                        et analyse des données pour produire
+                        des informations utiles.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Data</span>
+                        <span>Analyse</span>
+                        <span>Python</span>
+                    </div>
+
+                </article>
+
+
+                <!-- BIG DATA -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>06</span>
+                        <span>BIG DATA</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        🗄️
+                    </div>
+
+                    <h3>
+                        Big Data
+                    </h3>
+
+                    <p>
+                        Découverte des méthodes de traitement
+                        et d'organisation de grandes quantités
+                        de données.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Database</span>
+                        <span>Data</span>
+                        <span>Processing</span>
+                    </div>
+
+                </article>
+
+
+                <!-- NAVIGATION -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>07</span>
+                        <span>AERO</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        ✈️
+                    </div>
+
+                    <h3>
+                        Navigation aérienne
+                    </h3>
+
+                    <p>
+                        Intérêt pour les systèmes de navigation,
+                        communication et technologies
+                        aéronautiques.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Navigation</span>
+                        <span>Communication</span>
+                    </div>
+
+                </article>
+
+
+                <!-- SYSTEMES -->
+
+                <article class="skill-card glass reveal">
+
+                    <div class="skill-top">
+                        <span>08</span>
+                        <span>SYSTEM</span>
+                    </div>
+
+                    <div class="skill-icon">
+                        ⚙️
+                    </div>
+
+                    <h3>
+                        Systèmes informatiques
+                    </h3>
+
+                    <p>
+                        Utilisation d'outils informatiques,
+                        résolution de problèmes et
+                        environnement technique.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>OS</span>
+                        <span>Tools</span>
+                        <span>IT</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EXPERIENCE
+        ========================== -->
+
+        <section id="experience" class="section experience-section">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">
+                    03 / PARCOURS
+                </span>
+
+                <h2>
+                    Mon expérience
+                    <span>professionnelle</span>
+                </h2>
+
+            </div>
+
+
+            <div class="timeline">
+
+
+                <div class="timeline-line"></div>
+
+
+                <div class="timeline-item reveal">
+
+                    <div class="timeline-marker">
+                        <span></span>
+                    </div>
+
+                    <div class="timeline-card glass">
+
+                        <div class="timeline-date">
+                            09 SEPTEMBRE 2025 — 09 DÉCEMBRE 2025
+                        </div>
+
+                        <h3>
+                            Stage professionnel
+                        </h3>
+
+                        <h4>
+                            Service General Network — NGS
+                        </h4>
+
+                        <p>
+                            Stage de trois mois dans le domaine
+                            des télécommunications.
+                        </p>
+
+                        <p>
+                            J'ai notamment découvert le travail
+                            au poste de <strong>Back-Office Technique</strong>,
+                            avec une immersion dans l'environnement
+                            professionnel et les activités techniques.
+                        </p>
+
+                        <div class="experience-tags">
+
+                            <span>Télécommunications</span>
+                            <span>Back-Office</span>
+                            <span>Technique</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item reveal">
+
+                    <div class="timeline-marker">
+                        <span></span>
+                    </div>
+
+                    <div class="timeline-card glass">
+
+                        <div class="timeline-date">
+                            ACTUELLEMENT
+                        </div>
+
+                        <h3>
+                            Étudiant — L3
+                        </h3>
+
+                        <h4>
+                            ISGEI
+                        </h4>
+
+                        <p>
+                            Formation dans les domaines liés aux
+                            technologies, à l'informatique,
+                            aux télécommunications, aux réseaux
+                            et à l'électronique.
+                        </p>
+
+                        <div class="experience-tags">
+
+                            <span>Informatique</span>
+                            <span>Réseaux</span>
+                            <span>Télécom</span>
+                            <span>Électronique</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJECTS
+        ========================== -->
+
+        <section id="projects" class="section projects-section">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">
+                    04 / PROJETS
+                </span>
+
+                <h2>
+                    Ce que je
+                    <span>construis</span>
+                </h2>
+
+                <p>
+                    Des projets qui me permettent de mettre
+                    en pratique mes connaissances.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-header">
+                        <span>PROJECT_01</span>
+                        <span>WEB</span>
+                    </div>
+
+                    <div class="project-big-icon">
+                        &lt;/&gt;
+                    </div>
+
+                    <h3>
+                        Portfolio futuriste
+                    </h3>
+
+                    <p>
+                        Conception d'une interface personnelle
+                        moderne et responsive avec plusieurs
+                        animations.
+                    </p>
+
+                    <div class="project-footer">
+                        HTML · CSS · JavaScript
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-header">
+                        <span>PROJECT_02</span>
+                        <span>NETWORK</span>
+                    </div>
+
+                    <div class="project-big-icon">
+                        🌐
+                    </div>
+
+                    <h3>
+                        Architecture réseau
+                    </h3>
+
+                    <p>
+                        Étude de réseaux et compréhension
+                        des échanges entre équipements
+                        informatiques.
+                    </p>
+
+                    <div class="project-footer">
+                        TCP/IP · Network · Infrastructure
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-header">
+                        <span>PROJECT_03</span>
+                        <span>DATA</span>
+                    </div>
+
+                    <div class="project-big-icon">
+                        📈
+                    </div>
+
+                    <h3>
+                        Data Analytics
+                    </h3>
+
+                    <p>
+                        Exploration des données et création
+                        d'analyses permettant d'identifier
+                        des informations pertinentes.
+                    </p>
+
+                    <div class="project-footer">
+                        Data · Analytics · Python
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-header">
+                        <span>PROJECT_04</span>
+                        <span>ELECTRONIC</span>
+                    </div>
+
+                    <div class="project-big-icon">
+                        ⚡
+                    </div>
+
+                    <h3>
+                        Système électronique
+                    </h3>
+
+                    <p>
+                        Étude de circuits et systèmes
+                        électroniques avec une approche
+                        orientée pratique.
+                    </p>
+
+                    <div class="project-footer">
+                        Electronics · Signals · Embedded
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TOOLS
+        ========================== -->
+
+        <section class="section tools-section">
+
+            <div class="section-heading center reveal">
+
+                <span class="section-number">
+                    05 / TECHNOLOGIES
+                </span>
+
+                <h2>
+                    Mes outils
+                    <span>techniques</span>
+                </h2>
+
+            </div>
+
+
+            <div class="tools-cloud reveal">
+
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>MATLAB</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Linux</span>
+                <span>TCP/IP</span>
+                <span>Arduino</span>
+                <span>Database</span>
+                <span>Data</span>
+                <span>Networking</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading reveal">
+
+                <span class="section-number">
+                    06 / CONTACT
+                </span>
+
+                <h2>
+                    Construisons quelque
+                    <span>chose ensemble.</span>
+                </h2>
+
+                <p>
+                    Vous avez un projet, une idée ou une
+                    opportunité ? N'hésitez pas à me contacter.
+                </p>
+
+            </div>
+
+
+            <div class="contact-layout">
+
+
+                <div class="contact-details glass reveal">
+
+                    <h3>
+                        Mes coordonnées
+                    </h3>
+
+                    <p class="contact-intro">
+                        Je suis ouvert aux échanges,
+                        projets, collaborations et opportunités
+                        professionnelles.
+                    </p>
+
+
+                    <a
+                        href="tel:+261384828334"
+                        class="contact-line"
+                    >
+
+                        <div class="contact-symbol">
+                            ☎
+                        </div>
+
+                        <div>
+                            <small>TÉLÉPHONE</small>
+                            <strong>
+                                +261 38 482 8334
+                            </strong>
+                        </div>
+
+                    </a>
+
+
+                    <a
+                        href="mailto:rinopersonel2@gmail.com"
+                        class="contact-line"
+                    >
+
+                        <div class="contact-symbol">
+                            @
+                        </div>
+
+                        <div>
+                            <small>EMAIL</small>
+                            <strong>
+                                rinopersonel2@gmail.com
+                            </strong>
+                        </div>
+
+                    </a>
+
+
+                    <div class="contact-line">
+
+                        <div class="contact-symbol">
+                            🎓
+                        </div>
+
+                        <div>
+                            <small>FORMATION</small>
+                            <strong>
+                                ISGEI — L3
+                            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-line">
+
+                        <div class="contact-symbol">
+                            💻
+                        </div>
+
+                        <div>
+                            <small>PROFIL</small>
+                            <strong>
+                                Informatique & Télécom
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULAIRE -->
+
+                <form
+                    id="contactForm"
+                    class="contact-form glass reveal"
+                    novalidate
+                >
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Nom
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Votre nom"
+                            >
+
+                            <small class="error" id="nameError"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="votre@email.com"
+                            >
+
+                            <small class="error" id="emailError"></small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Sujet
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Sujet de votre message"
+                        >
+
+                        <small class="error" id="subjectError"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="7"
+                            placeholder="Écrivez votre message..."
+                        ></textarea>
+
+                        <small class="error" id="messageError"></small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="button button-primary send-button"
+                    >
+
+                        <span>Envoyer</span>
+
+                        <b>→</b>
+
+                    </button>
+
+
+                    <div
+                        id="formStatus"
+                        class="form-status"
+                    ></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            RINO<span>.</span>
+        </div>
+
+        <p>
+            Informatique · Télécommunications ·
+            Réseaux · Électronique · Data
+        </p>
+
+        <small>
+            © <span id="year"></span>
+            Rino Randrianjanahary — Tous droits réservés.
+        </small>
+
+    </footer>
+
+
+    <!-- =========================
+         BACK TO TOP
+    ========================== -->
+
+    <button
+        id="topButton"
+        class="top-button"
+        aria-label="Retour en haut"
+    >
+        ↑
+    </button>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
